@@ -1,5 +1,5 @@
 ### EX8 Web Scraping On E-commerce platform using BeautifulSoup
-### DATE: 
+### DATE: 20-11-2026
 ### AIM: To perform Web Scraping on Amazon using (beautifulsoup) Python.
 ### Description: 
 <div align = "justify">
@@ -75,5 +75,9 @@ else:
 ```
 
 ### Output:
+<img width="870" height="507" alt="image" src="https://github.com/user-attachments/assets/98cbf24f-af8e-427e-9b9e-bf2748bfbde9" />
+<img width="916" height="590" alt="image" src="https://github.com/user-attachments/assets/504dc4e8-062c-4757-bac6-4c653d37879f" />
 
 ### Result:
+Thus, To perform Web Scraping on Amazon using (beautifulsoup) Python has been executed
+successfully.
